@@ -1,0 +1,23 @@
+# Screenshots (not needed for production)
+screenshot.png
+new_screenshot.png
+footer_screenshot.png
+footer_v2.png
+
+# Large OG images (keep only og-image.png)
+og-image-new.png
+
+# Python scripts (development only)
+create_og.py
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
